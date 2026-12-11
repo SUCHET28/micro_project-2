@@ -1,0 +1,7 @@
+{
+  "java.jdt.ls.java.home": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.4.101-hotspot",
+  "java.import.gradle.enabled": true,
+  "java.import.gradle.java.home": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.4.101-hotspot",
+  "java.import.gradle.wrapper.enabled": true,
+  "java.import.gradle.offline.enabled": true
+}

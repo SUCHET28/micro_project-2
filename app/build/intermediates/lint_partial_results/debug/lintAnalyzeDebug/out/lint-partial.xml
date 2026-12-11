@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.2.1" type="partial_results">
+    <map id="NotificationPermission">
+        <entry
+            name="source"
+            boolean="true"/>
+    </map>
+    <map id="ScheduleExactAlarm">
+        <location id="0"
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/medicinereminder/utils/AlarmScheduler.java"
+            line="224"
+            column="13"
+            startOffset="8872"
+            endLine="224"
+            endColumn="108"
+            endOffset="8967"/>
+        <entry
+            name="ChecksExactAlarmPermission"
+            boolean="true"/>
+    </map>
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.settings.REQUEST_SCHEDULE_EXACT_ALARM (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/medicinereminder/MainActivity.java"
+                            line="119"
+                            column="33"
+                            startOffset="5291"
+                            endLine="119"
+                            endColumn="89"
+                            endOffset="5347"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.medicinereminder.MainActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.example.medicinereminder.receiver.BootReceiver"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.color.colorOnPrimary"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="7"
+            column="12"
+            startOffset="265"
+            endLine="7"
+            endColumn="33"
+            endOffset="286"/>
+        <location id="R.string.dashboard_title"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="12"
+            column="13"
+            startOffset="367"
+            endLine="12"
+            endColumn="35"
+            endOffset="389"/>
+        <entry
+            name="model"
+            string="attr[actionBarSize(R)],color[colorPrimaryContainer(U),colorBackground(U),colorPrimary(U),white(U),colorTextSecondary(U),colorTextPrimary(U),colorSurface(U),colorPrimaryDark(U),colorWarningBg(U),colorStatusPending(U),colorWarningText(U),colorDivider(U),colorStatusTaken(U),colorStatusMissed(U),colorSecondary(U),colorOnPrimary(D),colorStatusTakenBg(U),colorStatusPendingBg(U),colorStatusSnoozed(U),colorStatusSnoozedBg(U),colorStatusMissedBg(U),colorPaused(U),colorPausedBg(U)],drawable[bg_badge(U),ic_add(U),ic_alarm(U),ic_arrow_back(U),ic_check(U),ic_dashboard(U),ic_history(U),ic_launcher_foreground(U),ic_medication(U),ic_schedule(U),ic_settings(U)],id[toolbar(U),etMedicineName(U),spinnerMedicineType(U),etDosage(U),spinnerFrequency(U),etStartDate(U),etEndDate(U),layoutReminderTimes(U),btnAddReminderTime(U),cbSun(U),cbMon(U),cbTue(U),cbWed(U),cbThu(U),cbFri(U),cbSat(U),spinnerInstructions(U),etNotes(U),btnSaveMedicine(U),spinnerFilterMedicine(U),btnFilterDate(U),tvHistorySummary(U),recyclerHistory(U),tvEmptyHistory(U),bottomNavigation(U),cardPermissionBanner(U),tvPermissionMessage(U),btnEnablePermission(U),tvTodayDate(U),tvAdherencePercent(U),tvActiveCount(U),tvTakenCount(U),tvPendingCount(U),tvMissedCount(U),recyclerDashboardDoses(U),tvEmptyDashboard(U),fabAddMedicine(U),tvDetailName(U),tvDetailStatus(U),tvDetailTypeDosage(U),tvDetailFrequency(U),tvDetailDates(U),tvDetailInstructions(U),tvDetailNotes(U),layoutDetailSchedules(U),btnEditMedicine(U),btnToggleActive(U),btnDeleteMedicine(U),tabLayoutSchedule(U),recyclerSchedule(U),tvEmptySchedule(U),switchNotifications(U),switchSound(U),switchVibration(U),spinnerSnoozeDuration(U),rgTimeFormat(U),rb12Hour(U),rb24Hour(U),btnClearAllRecords(U),tvDoseTime(U),tvDoseMedicineName(U),tvDoseInfo(U),tvDoseStatusBadge(U),layoutDoseActions(U),btnSnoozeDose(U),btnTakeDose(U),tvHistoryMedName(U),tvHistoryScheduledTime(U),tvHistoryActualTime(U),tvHistoryStatus(U),tvReminderTimeValue(U),btnRemoveTime(U),tvScheduleMedName(U),tvScheduleDosage(U),tvScheduleState(U),tvScheduleTimes(U),tvScheduleDays(U),btnSchedulePause(U),btnScheduleEdit(U),btnScheduleDelete(U),nav_dashboard(U),nav_schedule(U),nav_history(U),nav_settings(U)],layout[activity_add_medicine(U),activity_history(U),activity_main(U),activity_medicine_details(U),activity_schedule(U),activity_settings(U),item_dashboard_dose(U),item_dose_history(U),item_reminder_time(U),item_schedule_medicine(U)],menu[bottom_nav_menu(U)],mipmap[ic_launcher(U),ic_launcher_round(U)],string[app_name(U),title_add_medicine(U),hint_medicine_name(U),label_medicine_type(U),hint_dosage(U),label_frequency(U),hint_start_date(U),hint_end_date(U),label_reminder_times(U),add_reminder_time(U),label_repeat_days(U),label_instructions(U),hint_notes(U),save_medicine(U),title_history(U),filter_pick_date(U),empty_history(U),permission_banner_notification(U),enable(U),today_adherence(U),tracked_medicines(U),completed_doses(U),pending_doses(U),missed_doses(U),upcoming_reminders(U),empty_dashboard(U),add_medicine(U),edit(U),pause(U),delete(U),title_schedule(U),tab_daily(U),tab_weekly(U),empty_schedule(U),title_settings(U),setting_enable_notifications(U),setting_reminder_sound(U),setting_reminder_vibration(U),setting_snooze_duration(U),setting_time_format(U),format_12_hour(U),format_24_hour(U),clear_all_records(U),snooze(U),mark_taken(U),nav_dashboard(U),nav_schedule(U),nav_history(U),nav_settings(U),dashboard_title(D),permission_banner_exact_alarm(U),dismiss(U),resume(U),update_medicine(U),title_edit_medicine(U),filter_all_medicines(U),filter_clear_date(U),clear_confirm_title(U),clear_confirm_message(U),delete_confirm_title(U),delete_confirm_message(U),cancel(U),confirm(U),notification_channel_name(U),notification_channel_desc(U)],style[Theme_MedicineReminder(U),Widget_Material3_TextInputLayout_OutlinedBox(R),Widget_Material3_Button_OutlinedButton(R),Widget_Material3_Button_TextButton(R),Theme_Material3_Light_NoActionBar(R)];18^1,77^2^3^0^4^85^86^c6^87^5^18^88^89^8a^8b^8c^6^8d^c7^8e^8f^90^91,78^2^3^0^92^4^7^18^93^c7^1^8^94^5^81,79^2^3^0^84^4^9^a^95^b^96^c8^7^5^97^6^c^98^d^99^9a^e^9b^9c^9d^9e^19^81,7a^2^3^0^4^7^6^18^d^c^5^9f^c7^a0^a1^e,7b^2^3^0^a2^4^7^5^a3^a4^a5^9e^19^81,7c^2^3^0^a6^4^7^a7^6^c^a8^a9^aa^18^ab^ac^ad^ae^e^c7^5^81,7d^7^18^8^6^5^a^af^c7^b0,7e^7^6^5^d^18,7f^7^6^e^c8,80^7^6^5^18^d^3^a0^c8^9f^a1^e,81^1d^b1^21^b2^1e^b3^22^b4,82^3^1f,83^3^1f,c5^c9^3^8^1^f^2^7;;;"/>
+    </map>
+
+</incidents>

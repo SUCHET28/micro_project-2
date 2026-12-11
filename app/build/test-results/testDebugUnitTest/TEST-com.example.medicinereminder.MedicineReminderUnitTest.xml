@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.medicinereminder.MedicineReminderUnitTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-11T10:30:48.127Z" hostname="LAPTOP-RCNTDR60" time="0.059">
+  <properties/>
+  <testcase name="formatTimeForDisplay_respects12And24HourFormats" classname="com.example.medicinereminder.MedicineReminderUnitTest" time="0.009"/>
+  <testcase name="computeNextTriggerTime_rollsToNextValidDay" classname="com.example.medicinereminder.MedicineReminderUnitTest" time="0.004"/>
+  <testcase name="isDayInRepeatDays_matchesCsvDays" classname="com.example.medicinereminder.MedicineReminderUnitTest" time="0.001"/>
+  <testcase name="computeNextTriggerTime_returnsNullAfterEndDate" classname="com.example.medicinereminder.MedicineReminderUnitTest" time="0.026"/>
+  <testcase name="calculateAdherencePercentage_computesCorrectly" classname="com.example.medicinereminder.MedicineReminderUnitTest" time="0.001"/>
+  <testcase name="isDateWithinRange_handlesStartAndEndDates" classname="com.example.medicinereminder.MedicineReminderUnitTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

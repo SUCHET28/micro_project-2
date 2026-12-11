@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#0D7377</color>
+    <color name="colorPrimaryDark">#095256</color>
+    <color name="colorPrimaryContainer">#E0F2F1</color>
+    <color name="colorSecondary">#14A098</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <color name="colorBackground">#F5F7FA</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorTextPrimary">#1A2433</color>
+    <color name="colorTextSecondary">#5C6B7E</color>
+    <color name="colorDivider">#E2E8F0</color>
+
+    <color name="colorStatusTaken">#1E8E5A</color>
+    <color name="colorStatusTakenBg">#E6F4ED</color>
+    <color name="colorStatusPending">#D97706</color>
+    <color name="colorStatusPendingBg">#FEF3C7</color>
+    <color name="colorStatusSnoozed">#4F46E5</color>
+    <color name="colorStatusSnoozedBg">#EEF2FF</color>
+    <color name="colorStatusMissed">#DC2626</color>
+    <color name="colorStatusMissedBg">#FEE2E2</color>
+
+    <color name="colorPaused">#64748B</color>
+    <color name="colorPausedBg">#F1F5F9</color>
+    <color name="colorWarningBg">#FFF7ED</color>
+    <color name="colorWarningText">#9A3412</color>
+    <color name="white">#FFFFFF</color>
+</resources>

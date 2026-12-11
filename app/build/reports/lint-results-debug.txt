@@ -1,0 +1,348 @@
+D:\micro_project 2\app\build.gradle:12: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk 36
+        ~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application or sdk runs on a version of Android that is more
+   recent than your targetSdk specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdk is
+   less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdk to the highest available value. Then
+   test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\HistoryAdapter.java:42: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\ScheduleAdapter.java:59: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\TodayDoseAdapter.java:47: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NotifyDataSetChanged":
+   The RecyclerView adapter's onNotifyDataSetChanged method does not specify
+   what about the data set has changed, forcing any observers to assume that
+   all existing items and structure may no longer be valid. `LayoutManager`s
+   will be forced to fully rebind and relayout all visible views.
+
+D:\micro_project 2\app\src\main\res\mipmap-anydpi-v26: Warning: This folder configuration (v26) is unnecessary; minSdkVersion is 26. Merge all the resources in this folder into mipmap-anydpi. [ObsoleteSdkInt]
+
+   Explanation for issues of type "ObsoleteSdkInt":
+   This check flags version checks that are not necessary, because the
+   minSdkVersion (or surrounding known API level) is already at least as high
+   as the version checked for.
+
+   Similarly, it also looks for resources in -vNN folders, such as values-v14
+   where the version qualifier is less than or equal to the minSdkVersion,
+   where the contents should be merged into the best folder.
+
+D:\micro_project 2\app\src\main\res\layout\activity_add_medicine.xml:88: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+            <LinearLayout
+             ~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_main.xml:134: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+                        <LinearLayout
+                         ~~~~~~~~~~~~
+
+   Explanation for issues of type "DisableBaselineAlignment":
+   When a LinearLayout is used to distribute the space proportionally between
+   nested layouts, the baseline alignment property should be turned off to
+   make the layout computation faster.
+
+D:\micro_project 2\app\src\main\res\layout\activity_add_medicine.xml:6: Warning: Possible overdraw: Root element paints background @color/colorBackground with a theme that also paints a background (inferred theme is @style/Theme.MedicineReminder) [Overdraw]
+    android:background="@color/colorBackground"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_history.xml:6: Warning: Possible overdraw: Root element paints background @color/colorBackground with a theme that also paints a background (inferred theme is @style/Theme.MedicineReminder) [Overdraw]
+    android:background="@color/colorBackground">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_main.xml:6: Warning: Possible overdraw: Root element paints background @color/colorBackground with a theme that also paints a background (inferred theme is @style/Theme.MedicineReminder) [Overdraw]
+    android:background="@color/colorBackground">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_medicine_details.xml:6: Warning: Possible overdraw: Root element paints background @color/colorBackground with a theme that also paints a background (inferred theme is @style/Theme.MedicineReminder) [Overdraw]
+    android:background="@color/colorBackground"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_schedule.xml:6: Warning: Possible overdraw: Root element paints background @color/colorBackground with a theme that also paints a background (inferred theme is @style/Theme.MedicineReminder) [Overdraw]
+    android:background="@color/colorBackground">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_settings.xml:6: Warning: Possible overdraw: Root element paints background @color/colorBackground with a theme that also paints a background (inferred theme is @style/Theme.MedicineReminder) [Overdraw]
+    android:background="@color/colorBackground">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_reminder_time.xml:6: Warning: Possible overdraw: Root element paints background @color/colorSurface with a theme that also paints a background (inferred theme is @style/Theme.MedicineReminder) [Overdraw]
+    android:background="@color/colorSurface"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+D:\micro_project 2\app\src\main\res\values\colors.xml:7: Warning: The resource R.color.colorOnPrimary appears to be unused [UnusedResources]
+    <color name="colorOnPrimary">#FFFFFF</color>
+           ~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\values\strings.xml:12: Warning: The resource R.string.dashboard_title appears to be unused [UnusedResources]
+    <string name="dashboard_title">Today\'s Medications</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests=true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests=true.
+
+   Available options:
+
+   **skip-libraries** (default is true):
+   Whether the unused resource check should skip reporting unused resources in libraries.
+
+   Many libraries will declare resources that are part of the library surface; other modules depending on the library will also reference the resources. To avoid reporting all these resources as unused (in the context of a library), the unused resource check normally skips reporting unused resources in libraries. Instead, run the unused resource check on the consuming app module (along with `checkDependencies=true`).
+
+   However, there are cases where you want to check that all the resources declared in a library are used; in that case, you can disable the skip option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UnusedResources">
+           <option name="skip-libraries" value="true" />
+       </issue>
+   </lint>
+   ```
+
+D:\micro_project 2\app\src\main\res\mipmap-anydpi-v26\ic_launcher.xml:2: Warning: The application adaptive icon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+D:\micro_project 2\app\src\main\res\mipmap-anydpi-v26\ic_launcher_round.xml:2: Warning: The application adaptive roundIcon is missing a monochrome tag [MonochromeLauncherIcon]
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+^
+
+   Explanation for issues of type "MonochromeLauncherIcon":
+   The system may use the coloring of the user's chosen wallpaper and theme to
+   tint app icons. Providing a <monochrome> layer (which will be used for
+   tinting) for every adaptive icon is strongly recommended, otherwise Android
+   16 QPR 2 and above will simply tint the color version of the icon, which
+   may look unusual. Devices running earlier Android versions will (with no
+   monochrome layer) show the untinted color icon for your app, which will
+   look inconsistent.
+
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\HistoryAdapter.java:60: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        holder.tvHistoryScheduledTime.setText("Scheduled: " + scheduledDisplay);
+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\HistoryAdapter.java:60: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        holder.tvHistoryScheduledTime.setText("Scheduled: " + scheduledDisplay);
+                                              ~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\HistoryAdapter.java:67: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            holder.tvHistoryActualTime.setText("Taken at: " + actualDisplay);
+                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\HistoryAdapter.java:67: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            holder.tvHistoryActualTime.setText("Taken at: " + actualDisplay);
+                                               ~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\MainActivity.java:158: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                tvAdherencePercent.setText(adherence + "%");
+                                           ~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\MedicineDetailsActivity.java:114: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        tvDetailTypeDosage.setText(med.getMedicineType() + " • " + med.getDosage());
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\MedicineDetailsActivity.java:115: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        tvDetailFrequency.setText("Frequency: " + med.getFrequency());
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\MedicineDetailsActivity.java:115: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        tvDetailFrequency.setText("Frequency: " + med.getFrequency());
+                                  ~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\MedicineDetailsActivity.java:120: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        tvDetailInstructions.setText("Instructions: " + (med.getInstructions() != null ? med.getInstructions() : "None"));
+                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\MedicineDetailsActivity.java:120: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        tvDetailInstructions.setText("Instructions: " + (med.getInstructions() != null ? med.getInstructions() : "None"));
+                                     ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\MedicineDetailsActivity.java:124: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            tvDetailNotes.setText("Notes: " + med.getNotes());
+                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\MedicineDetailsActivity.java:124: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvDetailNotes.setText("Notes: " + med.getNotes());
+                                  ~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\MedicineDetailsActivity.java:130: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvDetailStatus.setText("Active");
+                                   ~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\MedicineDetailsActivity.java:134: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            tvDetailStatus.setText("Paused");
+                                   ~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\ScheduleAdapter.java:77: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        holder.tvScheduleDosage.setText(med.getMedicineType() + " • " + med.getDosage());
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\ScheduleAdapter.java:80: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            holder.tvScheduleState.setText("Active");
+                                           ~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\ScheduleAdapter.java:86: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            holder.tvScheduleState.setText("Paused");
+                                           ~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\ScheduleAdapter.java:99: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        holder.tvScheduleTimes.setText("Times: " + (formattedTimes.isEmpty() ? "None" : String.join(", ", formattedTimes)));
+                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\ScheduleAdapter.java:99: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        holder.tvScheduleTimes.setText("Times: " + (formattedTimes.isEmpty() ? "None" : String.join(", ", formattedTimes)));
+                                       ~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\ScheduleAdapter.java:100: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        holder.tvScheduleDays.setText("Days: " + repeatDaysSummary);
+                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\java\com\example\medicinereminder\adapter\ScheduleAdapter.java:100: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        holder.tvScheduleDays.setText("Days: " + repeatDaysSummary);
+                                      ~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+D:\micro_project 2\app\src\main\res\layout\activity_add_medicine.xml:176: Warning: Hardcoded string "S", should use @string resource [HardcodedText]
+                    android:text="S"
+                    ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_add_medicine.xml:190: Warning: Hardcoded string "M", should use @string resource [HardcodedText]
+                    android:text="M"
+                    ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_add_medicine.xml:204: Warning: Hardcoded string "T", should use @string resource [HardcodedText]
+                    android:text="T"
+                    ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_add_medicine.xml:218: Warning: Hardcoded string "W", should use @string resource [HardcodedText]
+                    android:text="W"
+                    ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_add_medicine.xml:232: Warning: Hardcoded string "T", should use @string resource [HardcodedText]
+                    android:text="T"
+                    ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_add_medicine.xml:246: Warning: Hardcoded string "F", should use @string resource [HardcodedText]
+                    android:text="F"
+                    ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_add_medicine.xml:260: Warning: Hardcoded string "S", should use @string resource [HardcodedText]
+                    android:text="S"
+                    ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_main.xml:104: Warning: Hardcoded string "Today", should use @string resource [HardcodedText]
+                                    android:text="Today"
+                                    ~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_main.xml:122: Warning: Hardcoded string "0%", should use @string resource [HardcodedText]
+                                android:text="0%"
+                                ~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_main.xml:151: Warning: Hardcoded string "0", should use @string resource [HardcodedText]
+                                    android:text="0"
+                                    ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_main.xml:176: Warning: Hardcoded string "0", should use @string resource [HardcodedText]
+                                    android:text="0"
+                                    ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_main.xml:200: Warning: Hardcoded string "0", should use @string resource [HardcodedText]
+                                    android:text="0"
+                                    ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_main.xml:224: Warning: Hardcoded string "0", should use @string resource [HardcodedText]
+                                    android:text="0"
+                                    ~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_medicine_details.xml:53: Warning: Hardcoded string "Medicine", should use @string resource [HardcodedText]
+                            android:text="Medicine"
+                            ~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_medicine_details.xml:65: Warning: Hardcoded string "Active", should use @string resource [HardcodedText]
+                            android:text="Active"
+                            ~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_medicine_details.xml:76: Warning: Hardcoded string "Tablet • 1 tablet", should use @string resource [HardcodedText]
+                        android:text="Tablet • 1 tablet"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_medicine_details.xml:123: Warning: Hardcoded string "Scheduled Reminders", should use @string resource [HardcodedText]
+                android:text="Scheduled Reminders"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\activity_settings.xml:156: Warning: Hardcoded string "Note: On some devices, aggressive battery optimization may delay background alarms. Exclude Medicine Reminder from battery restrictions for best reliability.", should use @string resource [HardcodedText]
+                    android:text="Note: On some devices, aggressive battery optimization may delay background alarms. Exclude Medicine Reminder from battery restrictions for best reliability."
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_dashboard_dose.xml:30: Warning: Hardcoded string "08:00 AM", should use @string resource [HardcodedText]
+                android:text="08:00 AM"
+                ~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_dashboard_dose.xml:46: Warning: Hardcoded string "Paracetamol", should use @string resource [HardcodedText]
+                    android:text="Paracetamol"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_dashboard_dose.xml:55: Warning: Hardcoded string "1 tablet • After food", should use @string resource [HardcodedText]
+                    android:text="1 tablet • After food"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_dashboard_dose.xml:67: Warning: Hardcoded string "Pending", should use @string resource [HardcodedText]
+                android:text="Pending"
+                ~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_dose_history.xml:28: Warning: Hardcoded string "Paracetamol", should use @string resource [HardcodedText]
+                android:text="Paracetamol"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_dose_history.xml:38: Warning: Hardcoded string "Scheduled: 2026-12-11 08:00 AM", should use @string resource [HardcodedText]
+                android:text="Scheduled: 2026-12-11 08:00 AM"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_dose_history.xml:59: Warning: Hardcoded string "Taken", should use @string resource [HardcodedText]
+            android:text="Taken"
+            ~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_reminder_time.xml:17: Warning: Hardcoded string "08:00 AM", should use @string resource [HardcodedText]
+        android:text="08:00 AM"
+        ~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_reminder_time.xml:27: Warning: Hardcoded string "Remove", should use @string resource [HardcodedText]
+        android:text="Remove"
+        ~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_schedule_medicine.xml:33: Warning: Hardcoded string "Amoxicillin", should use @string resource [HardcodedText]
+                    android:text="Amoxicillin"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_schedule_medicine.xml:43: Warning: Hardcoded string "Capsule • 500mg", should use @string resource [HardcodedText]
+                    android:text="Capsule • 500mg"
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_schedule_medicine.xml:55: Warning: Hardcoded string "Active", should use @string resource [HardcodedText]
+                android:text="Active"
+                ~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_schedule_medicine.xml:66: Warning: Hardcoded string "Times: 08:00 AM, 08:00 PM", should use @string resource [HardcodedText]
+            android:text="Times: 08:00 AM, 08:00 PM"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\micro_project 2\app\src\main\res\layout\item_schedule_medicine.xml:76: Warning: Hardcoded string "Days: Every day", should use @string resource [HardcodedText]
+            android:text="Days: Every day"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+0 errors, 71 warnings

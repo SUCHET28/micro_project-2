@@ -1,0 +1,98 @@
+[
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_medication.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_medication.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_alarm.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_alarm.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\layout_item_dashboard_dose.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\layout\\item_dashboard_dose.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\drawable_bg_badge.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\drawable\\bg_badge.xml"
+    },
+    {
+        "merged": "com.example.medicinereminder.app-debug-31:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.example.medicinereminder.app-main-33:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\layout_activity_schedule.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\layout\\activity_schedule.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\layout_activity_add_medicine.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\layout\\activity_add_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_schedule.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_schedule.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\layout_activity_history.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\layout\\activity_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_dashboard.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_history.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\layout_item_dose_history.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\layout\\item_dose_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\layout_item_schedule_medicine.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\layout\\item_schedule_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\layout_item_reminder_time.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\layout\\item_reminder_time.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\drawable_ic_check.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\drawable\\ic_check.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-debug-31:\\layout_activity_medicine_details.xml.flat",
+        "source": "C:\\Users\\V SUCHET\\.gradle\\daemon\\9.8.1\\com.example.medicinereminder.app-main-33:\\layout\\activity_medicine_details.xml"
+    }
+]
